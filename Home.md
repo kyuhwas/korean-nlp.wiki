@@ -1,2 +1,1 @@
-Welcome to the korean-nlp wiki!
-https://github.com/emorynlp/korean-nlp.wiki.git
+https://github.com/emorynlp/korean-nlp/wiki/Part-of-Speech-Tags
